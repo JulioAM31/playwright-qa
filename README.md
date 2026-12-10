@@ -8,6 +8,7 @@ Los tests se ejecutan sobre [Sauce Demo](https://www.saucedemo.com), un sitio de
 
 - **Login exitoso:** ingresa con un usuario válido y verifica que se acceda a la tienda.
 - **Login fallido:** ingresa con una contraseña incorrecta y verifica que se muestre el mensaje de error.
+- **Agregar al carrito:** agrega un producto y verifica que el contador del carrito muestre 1.
 
 ## Tecnologías
 
